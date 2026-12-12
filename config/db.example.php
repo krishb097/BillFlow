@@ -3,7 +3,7 @@
 // Rename this file to db.php and update with your MySQL credentials
 
 $host = 'localhost';
-$db_name = 'billing_db';
+$db_name = 'your_database_name';
 $username = 'your_mysql_username';
 $password = 'your_mysql_password';
 
