@@ -13,7 +13,8 @@ A lightweight, secure Point of Sale (POS) and billing system built with PHP (PDO
 2. Copy `config/db.example.php` to `config/db.php` and set your MySQL credentials.
 3. Start Apache/PHP server and open `/auth/login.php`.
 ---
-[These are the Screenshots, You can check it out.]
+## [These are the Screenshots, You can check it out.]
+
 <img width="1486" height="814" alt="image" src="https://github.com/user-attachments/assets/16771b93-be88-4bf4-b374-6d18bb6604a1" />
 <img width="1480" height="816" alt="image" src="https://github.com/user-attachments/assets/0f126e34-19e7-4eac-ad41-add5d629cc89" />
 <img width="1482" height="812" alt="image" src="https://github.com/user-attachments/assets/698a5824-a4b6-4b3b-bbfe-536613186073" />
